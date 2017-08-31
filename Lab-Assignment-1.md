@@ -12,9 +12,9 @@ I have also assumed that doctors and physicians fall under the category of emplo
 ![](https://github.com/rajeswari-namana/CS5551_RajeswariNamana_labassignments/blob/master/Lab1/Documentation/classDiagrams.PNG)
 
 ## Task 2:
-To create ZenHub Tool Account. Create a board, 3 iterations, at least 5 tasks and show the analytics graph.
+To create ZenHub Tool Account and to create a board, 3 iterations, at least 5 tasks and to show the analytics graph.
 ### Solution:
-The screenshots are as follows:
+I have created ZenHub Tool Account and the screenshots are as follows:
 
 ### Screenshots:
 #### **Tasks(issues):**
@@ -39,8 +39,8 @@ To create a wiki page for lab assignment through GitHub:
 This is my wiki page which I created for ASE course lab assignment 1.
 
 ## Task 4:
-To create a GitHub Account and to create a repository by name "CS5551_myname_labassignments" in remote GitHub. Clone it to local machine.
+To create a GitHub Account and to create a repository by name "CS5551_myname_labassignments" in remote GitHub and to clone it to local machine.
 ### Solution:
-This is my GitHub account with and I have created a remote repository and named it as "CS5551_RajeswariNamana_labassignments". I also cloned it to my local machine. 
+This is my GitHub account and I have created a remote repository and named it as "CS5551_RajeswariNamana_labassignments". I also cloned it to my local machine. 
 
 
