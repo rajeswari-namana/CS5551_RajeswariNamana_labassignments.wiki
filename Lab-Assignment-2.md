@@ -25,12 +25,9 @@ I designed the first page of application as login page and if user is a new user
 
 ### Application:
 #### Login Page:
-![](https://raw.githubusercontent.com/rajeswari-namana/CS5551_RajeswariNamana_labassignments/master/Lab2/Documentation/p.PNG)
-#### Registration Page:
-![](https://raw.githubusercontent.com/rajeswari-namana/CS5551_RajeswariNamana_labassignments/master/Lab2/Documentation/p2.PNG)
-#### Login Page after registering:
-![](https://raw.githubusercontent.com/rajeswari-namana/CS5551_RajeswariNamana_labassignments/master/Lab2/Documentation/p3.PNG)
 ![](https://raw.githubusercontent.com/rajeswari-namana/CS5551_RajeswariNamana_labassignments/master/Lab2/Documentation/p1.PNG)
+#### Registration Page:
+![](https://raw.githubusercontent.com/rajeswari-namana/CS5551_RajeswariNamana_labassignments/master/Lab2/Documentation/p3.png)
 #### Main Page:
 ![](https://raw.githubusercontent.com/rajeswari-namana/CS5551_RajeswariNamana_labassignments/master/Lab2/Documentation/p4.PNG)
 ![](https://raw.githubusercontent.com/rajeswari-namana/CS5551_RajeswariNamana_labassignments/master/Lab2/Documentation/p5.PNG)
