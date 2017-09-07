@@ -7,10 +7,10 @@
 ### Task 1:
 
 To create wireframes and a web application with at least 4 pages consisting of:
-<b>1)Login Page</b> - (Use Local Storage to store the details of the users.)
-<b>2)Register Page</b> - For new users.
-<b>3)Home Page</b> - Home page should use any available external web service about map like traffic information at a Location. Location should have auto-complete feature for input.
-<b>4)Main Page</b> - Create a HTML5 page making good use of latest features from HTML5, CSS3 or bootstrap.
+<li><b>1)Login Page</b> - (Use Local Storage to store the details of the users.)</li>
+<li><b>2)Register Page</b> - For new users.</li>
+<li><b>3)Home Page</b> - Home page should use any available external web service about map like traffic information at a Location. Location should have auto-complete feature for input.</li>
+<li><b>4)Main Page</b> - Create a HTML5 page making good use of latest features from HTML5, CSS3 or bootstrap.</li>
 and making a good transition from one page to other.
 Code Quality: Check the quality of your code using JavaScript Code Quality Tool JSLint http://www.jslint.com/
 
