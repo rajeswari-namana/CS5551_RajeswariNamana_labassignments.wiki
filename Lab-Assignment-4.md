@@ -29,6 +29,7 @@ Design a login through any of the OAuth 2.0 service provided by the Social Netwo
 ### Login Page:
 ![](https://raw.githubusercontent.com/rajeswari-namana/CS5551_RajeswariNamana_labassignments/master/Lab4/Documentation/0-1.PNG)
 
+
 ### Registration Page:
 ![](https://raw.githubusercontent.com/rajeswari-namana/CS5551_RajeswariNamana_labassignments/master/Lab4/Documentation/0-2.PNG)
 
@@ -41,6 +42,7 @@ Design a login through any of the OAuth 2.0 service provided by the Social Netwo
 ### Login Page:
 #### Users can login either by registering or through Facebook account. 
 ![](https://raw.githubusercontent.com/rajeswari-namana/CS5551_RajeswariNamana_labassignments/master/Lab4/Documentation/1-2.PNG)
+![](https://raw.githubusercontent.com/rajeswari-namana/CS5551_RajeswariNamana_labassignments/master/Lab4/Documentation/f.PNG)
 
 ### Registration Pages:
 #### After entering the details, the user will be navigated to login page by pressing Register button.
