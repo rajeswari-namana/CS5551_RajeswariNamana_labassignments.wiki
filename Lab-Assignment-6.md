@@ -72,7 +72,6 @@ I have run tests for the following test cases:
 
 ## Link to source code:
 
-[https://github.com/rajeswari-namana/CS5551_RajeswariNamana_labassignments/tree/master/Lab6/Source/moviesAround](MoviesAround App)
-
+[MoviesAroundApp](https://github.com/rajeswari-namana/CS5551_RajeswariNamana_labassignments/tree/master/Lab6/Source/moviesAround)
 ***
  
