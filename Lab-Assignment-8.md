@@ -46,3 +46,11 @@ Based on the location of the user, the nearby theatres and rating are displayed.
 Based on the theatre rating its analysis i.e., positive or negative is displayed.
 
 ![](https://raw.githubusercontent.com/rajeswari-namana/CS5551_RajeswariNamana_labassignments/master/Lab8/Documentation/3.PNG)
+
+***
+
+## Source Code Link:
+
+***
+
+[Theatre Rating Analysis](https://github.com/rajeswari-namana/CS5551_RajeswariNamana_labassignments/tree/master/Lab8/Source)
