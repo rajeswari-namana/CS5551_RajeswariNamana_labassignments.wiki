@@ -9,6 +9,24 @@
 Create a rest application and deploy it on smart watch emulator.
 
 ***
+## Description:
+
+I have used google maps API to display my current location on android wear.
+
+***
+
+## Smart Watch Emulator Screenshots:
+
+![](https://raw.githubusercontent.com/rajeswari-namana/CS5551_RajeswariNamana_labassignments/master/Lab10/Documentation/6.JPG)
+
+The below screenshot displays location of user on google map in the smart watch emulator when the user clicks the button .
+
+Present location is displayed by the red marker.
+
+Since my current location is kansas, marker indicates my current location which is kansas.
+
+![](https://raw.githubusercontent.com/rajeswari-namana/CS5551_RajeswariNamana_labassignments/master/Lab10/Documentation/5.png)
+
 
 ## Task 2:
 Create a NodeJS mash up application and deploy on any of the available public cloud platforms like Heroku, AWS, Google Cloud Platformor Microsoft Azurealso share the link in the wiki page.
@@ -45,4 +63,6 @@ I have created a mashup application using Yandex and Youtube API which displays 
 ### Heroku Link: [Live App Link](https://vast-eyrie-77320.herokuapp.com/)
 
 ***
+## Source Code Link:
+
 
