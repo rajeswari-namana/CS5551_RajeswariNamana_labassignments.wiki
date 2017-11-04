@@ -60,7 +60,7 @@ I have created a mashup application using Yandex and Youtube API which displays 
 
 ### I used Heroku cloud platform to deploy my app.
 
-### Heroku Link: [Live App Link](https://vast-eyrie-77320.herokuapp.com/)
+### Heroku Link: https://vast-eyrie-77320.herokuapp.com/
 
 ***
 ## Source Code Link:
