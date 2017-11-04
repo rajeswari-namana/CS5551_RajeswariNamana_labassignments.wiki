@@ -23,7 +23,7 @@ The below screenshot displays location of user on google map in the smart watch 
 
 Present location is displayed by the red marker.
 
-Since my current location is kansas, marker indicates my current location which is kansas.
+Since my current location is kansas, marker indicates my current location as kansas.
 
 ![](https://raw.githubusercontent.com/rajeswari-namana/CS5551_RajeswariNamana_labassignments/master/Lab10/Documentation/5.png)
 
@@ -65,4 +65,4 @@ I have created a mashup application using Yandex and Youtube API which displays 
 ***
 ## Source Code Link:
 
-
+[Lab 10 Source Code](https://github.com/rajeswari-namana/CS5551_RajeswariNamana_labassignments/tree/master/Lab10)
